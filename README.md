@@ -34,6 +34,24 @@ The splitter uses a priority-based strategy:
 npm install
 ```
 
+## Quick Start Validation
+
+After installation, verify everything works:
+
+```bash
+# Run all tests to verify functionality
+npm test
+
+# Check code style compliance
+npm run lint
+
+# Run full validation (strict linting + tests)
+npm run validate
+
+# Compile TypeScript to JavaScript
+npm run compile
+```
+
 ## Usage
 
 ### TypeScript
@@ -119,23 +137,27 @@ Tests are defined in `tests/address-test-cases.csv` and cover:
 
 ## Development
 
+### Available Commands
+
+```bash
+# Testing
+npm test              # Run all tests
+npm run test:watch   # Run tests in watch mode
+
+# Code Quality
+npm run lint         # Check code style
+npm run lint:fix     # Auto-fix linting issues
+npm run lint:strict  # Strict linting (80 char, no single-letter vars)
+npm run validate     # Run strict linting + tests (pre-commit check)
+
+# Build
+npm run compile      # Compile TypeScript to JavaScript
+npm run clean        # Clean build artifacts
+```
+
 ### Code Quality
 
 The project follows the [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html) using `gts`.
-
-```bash
-# Check code style
-npm run lint
-
-# Auto-fix linting issues
-npm run lint:fix
-
-# Strict linting (80 char limit, no single-letter vars)
-npm run lint:strict
-
-# Run strict linting + tests (pre-commit validation)
-npm run validate
-```
 
 ### Code Style Rules
 
@@ -143,12 +165,6 @@ npm run validate
 - **Variable Naming**: Descriptive names required; no single-letter variables
 - **Comments**: Detailed comments explaining logic and rules
 - **Formatting**: Consistent formatting via Prettier and ESLint
-
-### Compile TypeScript
-
-```bash
-npm run compile
-```
 
 ## Project Structure
 
