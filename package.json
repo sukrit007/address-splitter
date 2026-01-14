@@ -1,0 +1,28 @@
+{
+  "name": "libpostal-test",
+  "version": "1.0.0",
+  "description": "Address splitting utility with tests",
+  "main": "addressSplitter.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "gts lint",
+    "lint:fix": "gts fix",
+    "lint:strict": "eslint src/**/*.ts tests/**/*.ts --max-warnings 0",
+    "validate": "npm run lint:strict && npm run test",
+    "clean": "gts clean",
+    "compile": "tsc",
+    "fix": "gts fix"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.53.0",
+    "@typescript-eslint/parser": "^8.53.0",
+    "eslint": "^8.0.0",
+    "gts": "^7.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.7.5"
+  }
+}

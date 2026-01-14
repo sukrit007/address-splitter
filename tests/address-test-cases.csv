@@ -1,0 +1,90 @@
+input,expectedLine1,expectedLine2,category
+123 Main Street Apt 4B,123 Main Street,Apt 4B,Standard US with units
+789 Elm Boulevard Suite 200,789 Elm Boulevard,Suite 200,Standard US with units
+111 First Street Apt# 5A,111 First Street,Apt# 5A,Standard US with units
+333 Third Boulevard Bld 3,333 Third Boulevard,Bld 3,Standard US with units
+444 Fourth Street Ste 100,444 Fourth Street,Ste 100,Standard US with units
+"2520 S Plaza Dr, Apt 3069","2520 S Plaza Dr,",Apt 3069,Standard US with units
+123 Main Street Apt. 4B,123 Main Street,Apt. 4B,Standard US with units
+789 Elm Boulevard Ste. 200,789 Elm Boulevard,Ste. 200,Standard US with units
+333 Third Boulevard Bld. 3,333 Third Boulevard,Bld. 3,Standard US with units
+555 Fifth Street Unit. 7,555 Fifth Street,Unit. 7,Standard US with units
+666 Sixth Avenue Floor. 8,666 Sixth Avenue,Floor. 8,Standard US with units
+777 Seventh Road Room. 9,777 Seventh Road,Room. 9,Standard US with units
+123 Apt. Rd Ste 15,123 Apt. Rd,Ste 15,Edge cases
+321 Pine Street,321 Pine Street,,Simple without units
+654 Maple Avenue,654 Maple Avenue,,Simple without units
+Broadway,Broadway,,Simple without units
+Main Street,Main Street,,Simple without units
+1234 North Main Street,1234 North Main Street,,Directional addresses
+7890 Northeast Pine Street,7890 Northeast Pine Street,,Directional addresses
+5678 South Oak Avenue Apt 2,5678 South Oak Avenue,Apt 2,Directional addresses
+1111 Southwest Cedar Avenue Apt 5A,1111 Southwest Cedar Avenue,Apt 5A,Directional addresses
+789 Queen Street West Apt 2B,789 Queen Street West,Apt 2B,Canadian addresses
+321 King Street East Unit 5,321 King Street East,Unit 5,Canadian addresses
+100 Yonge Street North,100 Yonge Street North,,Canadian addresses
+250 Bloor Street South Suite 300,250 Bloor Street South,Suite 300,Canadian addresses
+1500 Avenue Road Apt 12,1500 Avenue Road,Apt 12,Canadian addresses
+2000 Rue Saint-Jacques Unit 4,2000 Rue Saint-Jacques,Unit 4,Canadian addresses
+500 Rue de la Montagne Apt 5,500 Rue de la Montagne,Apt 5,Canadian addresses
+300 Boulevard René-Lévesque Suite 200,300 Boulevard René-Lévesque,Suite 200,Canadian addresses
+123 Martin Luther King Jr Boulevard,123 Martin Luther King Jr Boulevard,,Long street names
+456 John F Kennedy Memorial Highway Apt 2,456 John F Kennedy Memorial Highway,Apt 2,Long street names
+1000 Jean Baptiste Point du Sable Lake Shore Drive,1000 Jean Baptiste Point du Sable Lake Shore Drive,,Long street names
+789 Jean Baptiste Point du Sable Lake Shore Drive Apt 5,789 Jean Baptiste Point du Sable Lake Shore Drive,Apt 5,Long street names
+1 Apartment Road,1 Apartment Road,,Edge cases
+10 Suite Street,10 Suite Street,,Edge cases
+15 Building Avenue Unit 3,15 Building Avenue,Unit 3,Edge cases
+222 Second Avenue # 12,222 Second Avenue,# 12,Hash symbols
+123 Main Street#123,123 Main Street,#123,Hash symbols
+500 W Chandler Blvd #2022,500 W Chandler Blvd,#2022,Hash symbols
+123 E 42nd St Apt 5,123 E 42nd St,Apt 5,Directional with ordinal
+456 Main St Suite A,456 Main St,Suite A,Suite with letter only
+789 Park Ave Bldg 5 Floor 3 Apt 201,789 Park Ave Bldg 5 Floor 3,Apt 201,Multiple units (3 indicators)
+Av. Insurgentes 456 Int. 3,Av. Insurgentes 456,Int. 3,Mexico addresses
+Blvd. Reforma 789 Piso 5,Blvd. Reforma 789,Piso 5,Mexico addresses
+Calle Juarez 321 Depto 2B,Calle Juarez 321,Depto 2B,Mexico addresses
+Av. Universidad 500 Edificio A Depto 301,Av. Universidad 500 Edificio A,Depto 301,Mexico addresses
+500 Park Avenue Floor 12,500 Park Avenue,Floor 12,Additional variations
+100 University Drive Room 305,100 University Drive,Room 305,Additional variations
+200 Main Street Apartment 4B,200 Main Street,Apartment 4B,Additional variations
+PO Box 1234,PO Box 1234,,Additional variations
+,,,Additional variations
+Hollywood,Hollywood,,Additional variations
+123 Oak St Apt 2,123 Oak St,Apt 2,Additional variations
+456 Elm Ave Unit 5,456 Elm Ave,Unit 5,Additional variations
+789 MAIN STREET APT 3C,789 MAIN STREET,APT 3C,Additional variations
+  123  Main  Street  Apt  4  ,123 Main Street,Apt 4,Additional variations
+Some Random Text Without Structure,Some Random Text Without Structure,"",Fallback behavior
+123 Unknown Location Name,123 Unknown Location Name,"",Fallback behavior
+First Second,First Second,,Fallback behavior
+123 5th Avenue Apt 2,123 5th Avenue,Apt 2,Numbered streets
+456 42nd Street Suite 100,456 42nd Street,Suite 100,Numbered streets
+789 123rd Street,789 123rd Street,,Numbered streets
+123 Main St NE Apt 5,123 Main St NE,Apt 5,Compass abbreviations
+456 Oak Ave SW,456 Oak Ave SW,,Compass abbreviations
+789 Elm Blvd SE Unit 3,789 Elm Blvd SE,Unit 3,Compass abbreviations
+RR 1 Box 123,RR 1 Box 123,,Rural routes
+Rural Route 5,Rural Route 5,,Rural routes
+Highway 101 Mile Marker 45,Highway 101 Mile Marker 45,"",Highway addresses
+123 1/2 Main Street,123 1/2 Main Street,,Fractions
+456 1/2 Oak Ave Apt 2,456 1/2 Oak Ave,Apt 2,Fractions
+123-125 Main Street Apt 2,123-125 Main Street,Apt 2,Ranges
+100-102 Elm Avenue,100-102 Elm Avenue,,Ranges
+123 Main St Bldg 5 Apt 201,123 Main St Bldg 5,Apt 201,Multiple units
+456 Oak Ave Building A Suite 300,456 Oak Ave Building A,Suite 300,Multiple units
+123 Main Street Penthouse,123 Main Street Penthouse,,Unit variations
+456 Oak Ave Basement,456 Oak Ave Basement,,Unit variations
+789 Elm St Rear,789 Elm St Rear,,Unit variations
+100 Pine Ave Upper,100 Pine Ave Upper,,Unit variations
+200 Maple St Lower,200 Maple St Lower,,Unit variations
+300 Cedar Rd Trailer 5,300 Cedar Rd Trailer 5,,Unit variations
+400 Birch St Loft 3,400 Birch St Loft 3,,Unit variations
+500 Willow Ave Attic,500 Willow Ave Attic,,Unit variations
+Box 123,Box 123,,Box variations
+Mailbox 456,Mailbox 456,,Box variations
+PMB 789,PMB 789,,Box variations
+123 Main St PMB 456,123 Main St,PMB 456,Box variations
+Lot 45,Lot 45,,Lot numbers
+Space 12,Space 12,,Lot numbers
+123 Mobile Home Park Lot 45,123 Mobile Home Park,Lot 45,Lot numbers
